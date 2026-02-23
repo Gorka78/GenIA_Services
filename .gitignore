@@ -1,0 +1,4 @@
+*.venv/
+*venv/
+# Add this line to your .gitignore
+Python/Credit_scoring/.venv*/
