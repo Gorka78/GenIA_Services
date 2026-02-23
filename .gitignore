@@ -1,4 +1,9 @@
+# Virtual environments
+env/
+.venv/
+venv/
+.env/
 *.venv/
-*venv/
-# Add this line to your .gitignore
-Python/Credit_scoring/.venv*/
+**/env/
+**/.venv/
+**/venv/
